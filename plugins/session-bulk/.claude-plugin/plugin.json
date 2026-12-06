@@ -1,0 +1,1 @@
+{ "name": "session-bulk", "version": "0.1.0", "description": "Select many sessions at once and archive, unarchive or delete them", "types": "./types/index.d.ts" }

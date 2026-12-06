@@ -1,0 +1,9 @@
+{
+  "name": "lubolin-plugins",
+  "owner": { "name": "LuBolin" },
+  "description": "Small Claude Code plugins: an autopilot toggle and a bulk session manager.",
+  "plugins": [
+    { "name": "autopilot", "source": "./plugins/autopilot" },
+    { "name": "session-bulk", "source": "./plugins/session-bulk" }
+  ]
+}

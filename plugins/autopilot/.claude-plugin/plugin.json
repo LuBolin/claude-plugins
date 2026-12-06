@@ -1,0 +1,1 @@
+{ "name": "autopilot", "version": "0.1.1", "description": "One-click toggle: the agent makes assumptions instead of asking, and lists them at the end.", "types": "./types/index.d.ts" }
